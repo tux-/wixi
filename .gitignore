@@ -5,3 +5,5 @@
 temp/
 cache/
 storage/
+editorjs/node_modules/
+editorjs/package-lock.json

@@ -12,7 +12,7 @@ try {
 	$directory = dirname($file);
 
 	if (!file_exists($directory)) {
-		mkdir($directory);
+		mkdir($directory, 0777, true);
 	}
 
 	libxml_use_internal_errors(true);

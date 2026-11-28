@@ -1,0 +1,25 @@
+import EditorJS from '@editorjs/editorjs';
+import Header from '@editorjs/header';
+import NestedList from '@editorjs/nested-list';
+import CodeTool from '@editorjs/code';
+import InlineCode from '@editorjs/inline-code';
+import Table from '@editorjs/table';
+import Underline from '@editorjs/underline';
+import Delimiter from '@editorjs/delimiter';
+import Marker from '@editorjs/marker';
+import Checklist from '@editorjs/checklist';
+import Alert from 'editorjs-alert';
+import Strikethrough from 'editorjs-strikethrough';
+
+window.EditorJS = EditorJS;
+window.Header = Header;
+window.NestedList = NestedList;
+window.CodeTool = CodeTool;
+window.InlineCode = InlineCode;
+window.Table = Table;
+window.Underline = Underline;
+window.Delimiter = Delimiter;
+window.Marker = Marker;
+window.Checklist = Checklist;
+window.Alert = Alert;
+window.Strikethrough = Strikethrough;

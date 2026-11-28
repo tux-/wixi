@@ -19,19 +19,7 @@ Canvas::title(Config::get('sitename'));
 
 		<link rel="shortcut icon" href="<?=getPublicResource('favicon.png')?>">
 
-		<script src="<?=BASE_PATH?>editorjs/editorjs.js"></script>
-
-		<script src="<?=BASE_PATH?>editorjs/header.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/delimiter.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/nested-list.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/checklist.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/code.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/table.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/inline-code.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/underline.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/alert.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/marker.js"></script>
-		<script src="<?=BASE_PATH?>editorjs/strikethrough.js"></script>
+		<script src="<?=getPublicResource('js/editorjs.bundle.js')?>"></script>
 
 		<link rel="stylesheet" href="<?=getPublicResource('css/index.css')?>"/>
 
